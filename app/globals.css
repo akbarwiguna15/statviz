@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #edeee7;
+  color: #14181b;
+}
+
+.sig-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sig-divider .line {
+  flex: 1;
+  height: 1px;
+  background-color: #cbcfc3;
+}
+.sig-divider .mark {
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 12px;
+  color: #c1432e;
+}
